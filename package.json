@@ -1,6 +1,7 @@
 {
   "private": true,
   "scripts": {
+    "test": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test test",
     "start": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test start",
     "dev": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test run dev",
     "build": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test run build",
