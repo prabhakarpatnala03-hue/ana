@@ -1,11 +1,14 @@
 {
   "private": true,
+  "workspaces": [
+    "backend"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
-    "test": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test test",
-    "start": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test start",
-    "dev": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test run dev",
-    "build": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test run build",
-    "preview": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test run preview",
-    "backend": "npm --prefix Prabhakar-Patnala-Portfolio-anand-test run backend"
+    "start": "npm --workspace backend start",
+    "test": "npm --workspace backend test",
+    "backend": "npm --workspace backend start"
   }
 }
